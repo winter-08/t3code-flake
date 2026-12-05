@@ -1,36 +1,36 @@
 {
   "channels": {
     "stable": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "assets": {
         "x86_64-linux": {
           "name": "T3-Code-x86_64.AppImage",
-          "sha256": "dac1bbe9e93c1a5fb0942332befa998597f6a086232a87766ef5d8235a44f56d"
+          "sha256": "a13648ef0d9298cc6b5d53f4768105750dc089f4a38a78ea27bfa8e48ade7a45"
         },
         "aarch64-darwin": {
-          "name": "T3-Code-0.1.13-arm64.zip",
-          "sha256": "7f46fd2b07c90e6fedb623f4725bc4030ca6e86ce82f69a485ad4928ca89350d"
+          "name": "T3-Code-0.1.14-arm64.zip",
+          "sha256": "6ec25de7d8b6ed1e5e55b49b942f0dee34803c848f89b823b3ff2b0b4dd1ca3c"
         },
         "x86_64-darwin": {
-          "name": "T3-Code-0.1.13-x64.zip",
-          "sha256": "b535e02351687eb17697003cfc4e55b66f6ee03114f11df86834724e25145e20"
+          "name": "T3-Code-0.1.14-x64.zip",
+          "sha256": "21f1c826028f42a8c17076774c454667b9864cb197b604d004a563264942795d"
         }
       }
     },
     "nightly": {
-      "version": "0.1.14-nightly.20261205.5765",
+      "version": "0.1.15-nightly.20261205.5786",
       "assets": {
         "x86_64-linux": {
           "name": "T3-Code-Nightly-x86_64.AppImage",
-          "sha256": "a73f20ae06d2d55f9de00c400130f6d34e67f06e1a4ec40ea8d727c2c4aa429b"
+          "sha256": "a50d6a0f56e7c98861ad06d336059a8c2a21e415b95ed07e0866961e4c4866e8"
         },
         "aarch64-darwin": {
-          "name": "T3-Code-0.1.14-nightly.20261205.5765-arm64.zip",
-          "sha256": "9e78aa37a1390a54b4f052d38ba5f9f127bdb0f4ed980f94db92e84fcf9e2db2"
+          "name": "T3-Code-0.1.15-nightly.20261205.5786-arm64.zip",
+          "sha256": "0eaf9c038619d4c1086cb1bec619ed998298485675fbdf7245b1712cecb46a02"
         },
         "x86_64-darwin": {
-          "name": "T3-Code-0.1.14-nightly.20261205.5765-x64.zip",
-          "sha256": "676dc3b35e4c74da7dd1cef705d445a2990075d57d474e2526bbd22320044bbc"
+          "name": "T3-Code-0.1.15-nightly.20261205.5786-x64.zip",
+          "sha256": "d3d2112ed32cc39294ccec5c5c91935e56ed0d17602f1a59571816df300bbcba"
         }
       }
     }
