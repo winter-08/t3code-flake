@@ -133,7 +133,7 @@
               };
             };
           in
-          if pkgs.stdenv.isDarwin then darwinPackage else linuxPackage;
+          if pkgs.stdenv.hostPlatform.isDarwin then darwinPackage else linuxPackage;
 
         t3code = mkPackage {
           channel = "stable";
