@@ -18,19 +18,19 @@
       }
     },
     "nightly": {
-      "version": "0.1.19-nightly.20261230.7045",
+      "version": "0.1.19-nightly.20261231.7058",
       "assets": {
         "x86_64-linux": {
           "name": "T3-Code-Nightly-x86_64.AppImage",
-          "sha256": "6e68ba7fd3ad807db1d74181dc36114febeb2f220f3104b0d97e849b7dc9fa82"
+          "sha256": "3a06e877cc6e812dd4e1fdb8aa946167c9c35fb61480ed79ff6123fa6e849588"
         },
         "aarch64-darwin": {
-          "name": "T3-Code-0.1.19-nightly.20261230.7045-arm64.zip",
-          "sha256": "c698862b161c82380b634360afabd661998705fb1fc59176602f956744213cc3"
+          "name": "T3-Code-0.1.19-nightly.20261231.7058-arm64.zip",
+          "sha256": "69cf4f73e68ec633068063f9a83541ba63fe178bc567ea2cc13cc7128b05cff2"
         },
         "x86_64-darwin": {
-          "name": "T3-Code-0.1.19-nightly.20261230.7045-x64.zip",
-          "sha256": "7adb733107ae550d0d7c6cbb09fc572bf5f84402bc4afbe197d960ec5ddcc621"
+          "name": "T3-Code-0.1.19-nightly.20261231.7058-x64.zip",
+          "sha256": "b206e5f89603b43725c10bdfeda87769bef179c6c2a33da0deab868dfd19a802"
         }
       }
     }
